@@ -1,0 +1,151 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: #f8f7e4;
+}
+
+.welcome-block-title {
+    font-size: 48px;
+}
+
+.welcome-block-paragraph {
+    font-size: 20px;
+    width: 35%
+}
+
+.welcome-block-title,
+.welcome-block-paragraph {
+    margin-left: 10vh;
+}
+
+header,
+footer {
+    border: 0 solid transparent;
+    border-width: 0 2.5vh;
+    box-sizing: border-box;
+    background-color: rgb(247, 197, 60) !important;
+}
+
+.modal-content {
+    background-color: rgb(255, 245, 198)
+}
+
+.carousel-control-next,
+.carousel-control-prev {
+    width: auto;
+}
+
+.carousel-control-prev {
+    margin-left: -30px;
+}
+
+.carousel-control-next {
+    margin-right: -30px;
+}
+
+.container-text {
+    padding: 15vh 0;
+}
+
+
+.text-tag {
+    font-size: 36px;
+}
+
+@media (max-width: 991px) {
+    .license {
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+}
+
+@media (max-width: 714px) {
+    .welcome-block-paragraph {
+        width: 50%;
+    }
+}
+
+@media (max-width: 576px) {
+    .carousel-control-prev {
+        margin-left: 20px;
+    }
+
+    .text-tag {
+        font-size: 18px;
+    }
+
+    .carousel-control-next {
+        margin-right: 30px;
+    }
+
+    .container-pers-page {
+        border-inline-start-style: none;
+    }
+
+    .welcome-block-title {
+        text-align: center;
+    }
+
+    .welcome-block-paragraph {
+        font-size: 20px;
+        width: 75%;
+        text-align: center;
+    }
+
+
+}
+
+@media (max-width: 400px) {
+    .welcome-block-title {
+        text-align: center;
+        font-size: 36px;
+    }
+
+    .welcome-block-paragraph, .welcome-block-title {
+        margin-left: 5vh;
+    }
+}
+
+.pers-page-img {
+    min-width: 180px;
+}
+
+
+
+
+.container-personal {
+    border: 0 solid transparent;
+    border-width: 0 10vh;
+    box-sizing: border-box;
+}
+
+
+.button {
+    background-color: rgb(247, 170, 97) !important;
+}
+
+.height-150 {
+    height: 150px;
+}
+
+.nav-link:active {
+    background-color: rgb(247, 170, 97) !important;
+}
+
+.nav-pills .nav-link.active,
+.nav-pills .show>.nav-link {
+
+    background-color: rgb(247, 170, 97) !important;
+
+}
+
+.container-info {
+    padding: 100px 0 !important;
+}
+
+.footer-info {
+    margin-top: 27.5vh;
+}
